@@ -157,4 +157,6 @@ if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
   const p=$('#palco');$('.hero').addEventListener('pointermove',e=>{p.style.setProperty('--x',(e.clientX/innerWidth-.5)*2);p.style.setProperty('--y',(e.clientY/innerHeight-.5)*2)});
   for(const c of $$('.card,[data-gira]')){c.addEventListener('pointermove',e=>{const b=c.getBoundingClientRect(),x=(e.clientX-b.left)/b.width,y=(e.clientY-b.top)/b.height,k=c.dataset.gira===undefined?9:24;c.style.setProperty('--ry',(x-.5)*k+'deg');c.style.setProperty('--rx',(.5-y)*k+'deg');c.style.setProperty('--mx',x*100+'%');c.style.setProperty('--my',y*100+'%')});c.addEventListener('pointerleave',()=>{c.style.setProperty('--rx','0deg');c.style.setProperty('--ry','0deg')})}
  }}
-}for(const i of document.querySelectorAll('img[data-lg]'))i.src=document.querySelector('.marca img').src;</script></body></html>
+}for(const i of document.querySelectorAll('img[data-lg]'))i.src=document.querySelector('.marca img').src;</script><script>/* visitas pelo Metricool, sem cookies */
+(()=>{let n;try{if(location.hash==='#nao-contar'){localStorage.setItem('ct-nao','1');history.replaceState(null,'',location.pathname);alert('Pronto! As visitas deste aparelho não serão contadas.')}n=localStorage.getItem('ct-nao')}catch(e){}
+if(n)return;const j=document.createElement('script');j.async=true;j.src='https://tracker.metricool.com/app/resources/be.js';j.onload=()=>beTracker.t({hash:'a61eec208534de0010e208b56baf46ad'});document.head.appendChild(j)})()</script></body></html>
